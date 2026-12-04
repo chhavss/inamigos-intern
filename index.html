@@ -1,0 +1,305 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InAmigos Foundation</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#0d47a1,#43a047);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header img{
+    width:150px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.4);
+    margin-bottom:20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    font-size:1.2rem;
+    margin-top:10px;
+}
+
+section{
+    padding:60px 8%;
+}
+
+.section-title{
+    text-align:center;
+    color:#0d47a1;
+    margin-bottom:35px;
+    font-size:2rem;
+}
+
+.about{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+    font-size:1.1rem;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    color:#43a047;
+    margin-bottom:10px;
+}
+
+.impact{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.stat{
+    background:white;
+    width:220px;
+    padding:25px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.stat h2{
+    color:#0d47a1;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+.cta{
+    text-align:center;
+    background:linear-gradient(135deg,#43a047,#0d47a1);
+    color:white;
+    padding:70px 20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 35px;
+    background:white;
+    color:#0d47a1;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#f0f0f0;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" alt="InAmigos Foundation Logo">
+
+    <h1>InAmigos Foundation</h1>
+
+    <p>Uniting Minds for Change</p>
+</header>
+
+<section>
+    <h2 class="section-title">About Us</h2>
+
+    <div class="about">
+        <p>
+            InAmigos Foundation is a non-profit organization dedicated
+            to creating positive social impact through education,
+            women empowerment, environmental sustainability,
+            youth development, animal welfare, and community service.
+            Through various initiatives and volunteer-driven projects,
+            we strive to build a more inclusive and compassionate society.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Our Projects</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <img src="bachpanshala.png" alt="Project Bachpanshala">
+
+            <div class="card-content">
+                <h3>Project BACHPANSHALA</h3>
+                <p>
+                    Providing education, mentorship, and learning
+                    opportunities to underprivileged children.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="udaan.png" alt="Project Udaan">
+
+            <div class="card-content">
+                <h3>Project UDAAN</h3>
+                <p>
+                    Empowering women through skill development,
+                    entrepreneurship, and awareness programs.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="logo.png" alt="Project Seva">
+
+            <div class="card-content">
+                <h3>Project SEVA</h3>
+                <p>
+                    Supporting communities with food, clothing,
+                    and essential resources for a better life.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="logo.png" alt="Project Prakriti">
+
+            <div class="card-content">
+                <h3>Project PRAKRITI</h3>
+                <p>
+                    Promoting environmental sustainability through
+                    tree plantation and awareness campaigns.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Our Impact</h2>
+
+    <div class="impact">
+
+        <div class="stat">
+            <h2>50,000+</h2>
+            <p>Lives Impacted</p>
+        </div>
+
+        <div class="stat">
+            <h2>20,000+</h2>
+            <p>Trees Planted</p>
+        </div>
+
+        <div class="stat">
+            <h2>30,000+</h2>
+            <p>Youth Trained</p>
+        </div>
+
+        <div class="stat">
+            <h2>1000+</h2>
+            <p>Volunteers</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Gallery</h2>
+
+    <div class="gallery">
+        <img src="logo.png" alt="InAmigos Logo">
+        <img src="bachpanshala.png" alt="Children Education">
+        <img src="udaan.png" alt="Women Empowerment">
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Become a Volunteer</h2>
+
+    <p>
+        Join InAmigos Foundation and contribute to creating
+        meaningful social change in communities across India.
+    </p>
+
+    <a href="#" class="btn">Join Us Today</a>
+</section>
+
+<footer>
+    <p>
+        © 2026 InAmigos Foundation | Uniting Minds for Change
+    </p>
+</footer>
+
+</body>
+</html>
+```
